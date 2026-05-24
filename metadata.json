@@ -1,0 +1,6 @@
+{
+  "name": "烟火搭子食光地图",
+  "description": "面向年轻饕餮与深夜搭子的扁平烟火气组局探店地图网站，支持自定义奇葩评分、主理人AA预付组局及模拟微信小程序线上极速报名与微信支付。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
